@@ -18,29 +18,44 @@ First make sure you have a working copy of the repo, the site is built using [je
 5. Copy this template
 
         ---
-        layout: post
-        title:  "PCMDI3 openid failing"
-        categories: openid, pcmdi3 
-        date:   2015-01-27 09:05:12
+        layout: post                              <--don't touch
+        title:  "Add your title here"             <-- keep the quotes " ... "
+        categories: openid, pcmdi3                <-- No quotes, comma separated tags
+        date:   2015-01-27 09:05:12               <-- current date and time
         ---
 
         ###Question
-        I can not log in with my pcmdi3 opedid?  `https://pcmdi3.llnl.gov/esgcet/myopenid/username` I'm getting an error `Error: unable to resolve OpenID identifier.`.
+        User Question is blah? `example code`
 
         ###Anwser
-        All pcmdi3 openids have been truncated. Unfortunately, they have not yet been purged from all nodes' databases, which means that if you click `forgot openid` it may display a pcmdi3 openid that you will be unable to login with it.
+        Question Answer is, it does not work that way!
 
         ###Solution
-      If you want to stay with pcmdi, create a new account on pcmdi9[here][pcmdi9]. You may also feel free to create an account on any node in the federation. A full list can be found [here][nodelist].
-
-        [pcmdi9]: https://pcmdi9.llnl.gov/esgf-web-fe/createAccount
-        [nodelist]: https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-List
+        May not need this section but if they can do a work around this makes scenes to me.
 
 6. Paste and complete template
-7. Need a crash course in Github flavored MarkDown?
+7. Need a crash course in Github flavored MarkDown? [Check it][ci]
 8. Test
-9. Make a merge request
+
+        jekyll build 
+        jekyll s
+
+9. Push to local repo
+  * once it works and looks the way you like
+
+        pwd
+        /to/some/working/space/esgf-swt
+        git status
+        output showing you added one file
+        git add _post/date-title.markdown
+        git commit -am "adding question blah"
+        git push
+
+10. Make a pull request
+  * https://github.com/esgf/esgf-swt
+  * click the green make a pull request button
 
 [li]: https://github.com/login
 [tsa]: https://github.com/blog/1614-two-factor-authentication
 [sk]: https://help.github.com/articles/generating-ssh-keys/
+[ci]: https://help.github.com/articles/github-flavored-markdown/
