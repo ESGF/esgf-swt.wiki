@@ -1,5 +1,5 @@
-####Please Follow this formate
-Order descending by date
+####Page Formate
+Order descending by date (newest on top)
 
     ###Date:
     ###Members in attendance:
