@@ -33,7 +33,14 @@ Torsten Rathmann
   * cmip5 (mailing list)
   * codex (mailing list)
   * Mac / OS technically questions
+* need a group email list (not for users! - just support)
  
 ###Notes:
+* Mailing List creation
+  * users ()
+  * scientific ()
+  * technically ()
+  * support ()
+  * devel ()
   
 ---
