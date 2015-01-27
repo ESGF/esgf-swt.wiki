@@ -21,6 +21,7 @@ Matthew Harris
 * Wiki is sad
 * Askbot is sad
 * Mailing list is sad
+* adding issues for developers is a pain
 * User support needs more focus
 
 ###Minutes:
