@@ -14,6 +14,9 @@ January 27, 2015 @7:00PST
 
 ###Members in attendance:
 Matthew Harris
+Catalina 
+Frank Toussanint
+Torsten Rathmann
 
 ###Agenda:
 * Documentation: developers don’t write it, and users don’t read it.
@@ -25,6 +28,9 @@ Matthew Harris
 * User support needs more focus
 
 ###Minutes:
-
+* Introductions
+* Topic Suggestions
+* Everyday Problems
+ 
 ###Notes:
 ---
