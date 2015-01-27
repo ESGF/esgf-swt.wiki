@@ -1,3 +1,3 @@
 Welcome to the esgf-swt wiki!
 
-#Meeting Notes
+####[Meeting Notes](https://github.com/ESGF/esgf-swt/wiki/Meeting-Notes)
