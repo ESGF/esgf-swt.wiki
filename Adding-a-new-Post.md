@@ -22,6 +22,7 @@ First make sure you have a working copy of the repo, the site is built using [je
         title:  "Add your title here"             <-- keep the quotes " ... "
         categories: openid, pcmdi3                <-- No quotes, comma separated tags
         date:   2015-01-27 09:05:12               <-- current date and time
+        author: Your Name                         <-- no really your name
         ---
 
         ###Question
