@@ -19,18 +19,21 @@ Frank Toussanint
 Torsten Rathmann
 
 ###Agenda:
-* Documentation: developers don’t write it, and users don’t read it.
-* Site is sad 
-* Wiki is sad
-* Askbot is sad
-* Mailing list is sad
-* adding issues for developers is a pain
-* User support needs more focus
-
-###Minutes:
 * Introductions
 * Topic Suggestions
 * Everyday Problems
+
+###Minutes:
+* Making email archive public may not be `right` or `allowed`
+* For now tabling / Dropping askbot
+* Will create a FAQ website and make instructions
+* Need a scientific email list for model/data questions. (ask Karl)
+  * looking for data
+  * questions of data integrity 
+  * cmip5 (mailing list)
+  * codex (mailing list)
+  * Mac / OS technically questions
  
 ###Notes:
+  
 ---
