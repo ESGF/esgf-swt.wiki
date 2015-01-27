@@ -37,12 +37,19 @@ Torsten Rathmann
 * send doodle for Monthly esgf-swt meeting / communicate through email 
  
 ###Notes:
-* Mailing List creation
-  * users ()
-  * scientific ()
-  * technically ()
-  * support ()
-  * devel ()
-  * list for all esgf lists
+Mailing List | Email
+--- | ---
+users | esgf-user@lists.llnl.gov
+scientific | https://climatedataguide.ucar.edu/
+technically | ??
+Support Working Team | esgf-swt@llnl.gov
+developer list | sgf-devel@llnl.gov
+Install Working Team | esgf_iwt@llnl.gov
+Compute Working Team | esgf-cwt@llnl.gov
+Identity Entitlement Access Management | esgf-idea@llnl.gov
+Project Leads | esgf-project-leads@llnl.gov
+Publication Working Team | esgf-pwt@llnl.gov
+Replication and Versioning Working Team | esgf-rvwt@llnl.gov
+
 
 ---
