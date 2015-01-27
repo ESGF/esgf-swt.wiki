@@ -3,23 +3,43 @@ First make sure you have a working copy of the repo, the site is built using [je
 1. Install Ruby / Gem manager / Jekyll
   * I'll leave this up to you feel free to ask for help
 2. Fork the repo
-  * In your fav browser go to https://github.com/ESGF/esgf-swt (make sure your [logged in][li] have you set up [two step authentication][tsa]?)
+  * In your fav browser go to https://github.com/ESGF/esgf-swt (make sure your [logged in][li]. Have you set up [two step authentication][tsa]?)
   * Click `Fork`
 3. Clone your repo (make sure you have updated your [ssh key][sk])
 
         cd /to/some/working/space
         git clone git@github.com:username/esgf-swt 
     
-3. Create a new FAQ (enter the actual date please)(use any editor)
+4. Create a new FAQ (enter the actual date please)(use any editor)
 
         cd esgf-swt
         vim _post/2015_01_27-name-of-question.markdown
 
-4. Copy this template
+5. Copy this template
 
-5. Paste and complete template
-6. Test
-7. Make a merge request
+        ---
+        layout: post
+        title:  "PCMDI3 openid failing"
+        categories: openid, pcmdi3 
+        date:   2015-01-27 09:05:12
+        ---
+
+       ###Question
+      I can not log in with my pcmdi3 opedid?  `https://pcmdi3.llnl.gov/esgcet/myopenid/username` I'm getting an error `Error: unable to resolve OpenID identifier.`.
+
+      ###Anwser
+      All pcmdi3 openids have been truncated. Unfortunately, they have not yet been purged from all nodes' databases, which means that if you click `forgot openid` it may display a pcmdi3 openid that you will be unable to login with it.
+
+      ###Solution
+      If you want to stay with pcmdi, create a new account on pcmdi9[here][pcmdi9]. You may also feel free to create an account on any node in the federation. A full list can be found [here][nodelist].
+
+      [pcmdi9]: https://pcmdi9.llnl.gov/esgf-web-fe/createAccount
+      [nodelist]: https://github.com/ESGF/esgf.github.io/wiki/Peer-Node-List
+
+6. Paste and complete template
+7. Need a crash course in Github flavored MarkDown?
+8. Test
+9. Make a merge request
 
 [li]: https://github.com/login
 [tsa]: https://github.com/blog/1614-two-factor-authentication
