@@ -7,13 +7,13 @@ First make sure you have a working copy of the repo, the site is built using [je
   * Click `Fork`
 3. Clone your repo (make sure you have updated your [ssh key][sk])
 
-    cd /to/some/working/space
-    git clone git@github.com:username/esgf-swt 
+        cd /to/some/working/space
+        git clone git@github.com:username/esgf-swt 
     
 3. Create a new FAQ (enter the actual date please)(use any editor)
 
-    cd esgf-swt
-    vim _post/2015_01_27-name-of-question.markdown
+        cd esgf-swt
+        vim _post/2015_01_27-name-of-question.markdown
 
 4. Copy this template
 
