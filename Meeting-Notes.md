@@ -34,6 +34,7 @@ Torsten Rathmann
   * codex (mailing list)
   * Mac / OS technically questions
 * need a group email list (not for users! - just support)
+* send doodle for Monthly esgf-swt meeting / communicate through email 
  
 ###Notes:
 * Mailing List creation
@@ -42,5 +43,6 @@ Torsten Rathmann
   * technically ()
   * support ()
   * devel ()
-  
+  * list for all esgf lists
+
 ---
