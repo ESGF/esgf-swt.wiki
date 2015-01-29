@@ -18,11 +18,11 @@ First, make sure you have a working copy of the repo. The site is built using [j
 5. Copy this template
 
         ---
-        layout: post                              #<-- don't touch
-        title:  "Add your title here"             #<-- keep the quotes " ... "
-        categories: openid, pcmdi3                #<-- No quotes, comma separated tags
-        date:   2015-01-27 09:05:12               #<-- current date and time
-        author: Your Name                         #<-- Replace with the name you want associated with the question
+        layout: post                     #<-- don't touch
+        title:  "Add your title here"    #<-- keep the quotes " ... "
+        categories: openid, pcmdi3       #<-- No quotes, comma separated tags
+        date:   2015-01-27 09:05:12      #<-- current date and time
+        author: Your Name                #<-- Replace with the name
         ---
 
         ### Question
@@ -32,7 +32,8 @@ First, make sure you have a working copy of the repo. The site is built using [j
         Enter the answer to the question here
 
         ### Solution
-        This section is optional, but if there are any work-arounds, or other ways to not have this problem, that could go here.
+        This section is optional, but if there are any work-arounds, 
+        or other ways to not have this problem, that could go here.
 
 6. Paste and fill in template
 7. Need a crash-course in Github Flavored MarkDown? [Here's a tutorial][ci].
