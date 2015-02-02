@@ -9,13 +9,35 @@ Order descending by date (newest on top)
     ---
 
 ---
+
+###Date: February 4, 2015
+
+###Members in attendance:
+
+###Agenda:
+* New support FAQ site  http://esgf.github.io/esgf-swt/
+  * Should we do a go-to-meeting for a tutorial on how to add content to the site?
+* Our Support github
+  * Repo - https://github.com/esgf/esgf-swt 
+  * Wiki - https://github.com/esgf/esgf-swt/wiki 
+  * Issues - https://github.com/esgf/esgf-swt/issues
+* Second Level Support - https://github.com/ESGF/esgf-swt/wiki/Second-Level-Support
+  * Review of other / scientific email list for some second level support
+* Vote / decide on our monthly phone meeting (First Wednesday of each month at 8am pst?)
+* Has every one been invited to the esgf-swt team on github / and have you accepted your indentation? https://github.com/ESGF
+
+###Minutes:
+
+###Notes:
+
+---
 ###Date:
 January 27, 2015 @7:00PST
 
 ###Members in attendance:
-Matthew Harris
-Catalina 
-Frank Toussanint
+Matthew Harris,
+Claire Trenham,
+Frank Toussanint,
 Torsten Rathmann
 
 ###Agenda:
