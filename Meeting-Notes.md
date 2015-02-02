@@ -10,7 +10,7 @@ Order descending by date (newest on top)
 
 ---
 
-###Date: February 4, 2015
+###Date: February 4, 2015 @8:00AM PST
 
 ###Members in attendance:
 
@@ -31,8 +31,7 @@ Order descending by date (newest on top)
 ###Notes:
 
 ---
-###Date:
-January 27, 2015 @7:00PST
+###Date: January 27, 2015 @7:00AM PST
 
 ###Members in attendance:
 Matthew Harris,
