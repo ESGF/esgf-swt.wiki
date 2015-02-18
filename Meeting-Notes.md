@@ -16,7 +16,8 @@ Order descending by date (newest on top)
 Matthew Harris,
 Claire Trenham,
 Frank Toussanint,
-Torsten Rathmann
+Torsten Rathmann,
+Dean Williams
 
 ###Agenda:
 * switch to monthly meetings?
@@ -24,6 +25,10 @@ Torsten Rathmann
 * FAQ site
 
 ###Minutes:
+* yes monthly meetings will work.
+* second level support
+  * esgf-devel email asking for second level support
+  * 6 people agreed to help (list please)
 
 ###Notes:
 
