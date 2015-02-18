@@ -1,4 +1,4 @@
-####Page Formate
+####Page Format
 Order descending by date (newest on top)
 
     ###Date:
@@ -10,9 +10,32 @@ Order descending by date (newest on top)
 
 ---
 
+###Date: February 18, 2015 @7:00am PST
+
+###Members in attendance: 
+Matthew Harris,
+Claire Trenham,
+Frank Toussanint,
+Torsten Rathmann
+
+###Agenda:
+* switch to monthly meetings?
+* second level support?
+* FAQ site
+
+###Minutes:
+
+###Notes:
+
+---
+
 ###Date: February 4, 2015 @8:00AM PST
 
 ###Members in attendance:
+Matthew Harris,
+Claire Trenham,
+Frank Toussanint,
+Torsten Rathmann
 
 ###Agenda:
 * New support FAQ site  http://esgf.github.io/esgf-swt/
