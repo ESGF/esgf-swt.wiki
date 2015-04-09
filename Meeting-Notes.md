@@ -7,6 +7,18 @@ Order descending by date (newest on top)
     ###Minutes:
     ###Notes:
     ---
+---
+
+###Date: April 15, 2015 @8:00am PST
+
+###Members in attendance: 
+
+###Agenda:
+* add items here
+
+###Minutes:
+
+###Notes:
 
 ---
 
