@@ -9,12 +9,17 @@ Order descending by date (newest on top)
     ---
 ---
 
-###Date: April 15, 2015 @8:00am PST
+###Date: June 2, 2015 @7:00am PST
 
 ###Members in attendance: 
 
 ###Agenda:
-* add items here
+* First level support
+* Second level support
+* Copy to esgf-user mailing list also in case of personal emails?
+* FAQ
+* SWT Wiki: page containing proposals of users?
+* Welcome email with link to tutorial and other help?
 
 ###Minutes:
 
