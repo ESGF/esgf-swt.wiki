@@ -26,6 +26,11 @@ Order descending by date (newest on top)
 ###Date: June 2, 2015 @7:00am PST
 
 ###Members in attendance: 
+Katharina Berger,
+Matthew Harris,
+Torsten Rathmann,
+Frank Toussaint,
+Dean Williams
 
 ###Agenda:
 * First level support
@@ -36,8 +41,12 @@ Order descending by date (newest on top)
 * Welcome email with link to tutorial and other help?
 
 ###Minutes:
-
-###Notes:
+* First level support: Matthew will replace Torsten if Torsten is absent for more than one week.
+* Second level support: If first level support cannot answer a question, it shall be sent to esgf-devel or a specialized working team list. If an admin of a malfunctioning node does not respond, the question shall also be forwarded to esgf-devel.
+* In case of personal emails the answers shall also be sent to esgf-user if the question is new.
+* The FAQ has comprehensively been revised and contains 49 recent user questions now. Links to the FAQ are set the ESGF User Guide, DKRZ ESGF portal and ENES portal. Links from all ESGF portals will come with the next software release. A minor issue concerning unnumbered lists has to be solved. The FAQ topics have to be adapted too.
+* We want to collect user proposals. This concerns proposals in the esgf-user mailing list and in direct emails.
+* A link to help information should be added to CoG.
 
 ---
 
@@ -46,7 +55,7 @@ Order descending by date (newest on top)
 ###Members in attendance: 
 Matthew Harris,
 Claire Trenham,
-Frank Toussanint,
+Frank Toussaint,
 Torsten Rathmann,
 Dean Williams
 
@@ -59,7 +68,7 @@ Dean Williams
 * yes monthly meetings will work.
 * second level support
   * esgf-devel email asking for second level support
-  * 6 people agreed to help (list please)
+  * 6 people agreed to help: Luca Cinquini (search, CoG), Antonio Cofiño (Windows, Matlab, Octave), Philip Kershaw (security related questions), Qizong Wu (Mac, CMIP5, Linux with wget scripting), Zhenya Song (Mac, CMIP5) and Maarten Plieger (GIS)
 
 ###Notes:
 
