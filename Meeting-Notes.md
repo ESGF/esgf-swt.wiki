@@ -9,6 +9,20 @@ Order descending by date (newest on top)
     ---
 ---
 
+###Date: June 30, 2015 @7:00am PST
+
+###Members in attendance: 
+
+###Agenda:
+* ESGF Overhaul: Which info is allowed to be given to users? CoG? Data sources outside ESGF?
+* FAQ
+* Criteria for portal quality
+
+###Minutes:
+
+###Notes:
+---
+
 ###Date: June 2, 2015 @7:00am PST
 
 ###Members in attendance: 
