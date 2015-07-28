@@ -12,6 +12,9 @@ Order descending by date (newest on top)
 ###Date: June 30, 2015 @7:00am PST
 
 ###Members in attendance: 
+Katharina Berger,
+Matthew Harris,
+Torsten Rathmann
 
 ###Agenda:
 * ESGF Overhaul: Which info is allowed to be given to users? CoG? Data sources outside ESGF?
@@ -19,6 +22,21 @@ Order descending by date (newest on top)
 * Criteria for portal quality
 
 ###Minutes:
+**ESGF Overhaul:** 
+* We may point to the new graphical search surface CoG and to software updates in our support answers. 
+* Since overhaul will take several weeks, Torsten asked via esgf-devel mailing list where and how ESGF data could be downloaded directly from the institutions. The answers will be collected. (In the meantime they have been [published](https://verc.enes.org/community/announcements/news/esgf-data-nodes-down).)
+* A question on top of the FAQ shall be added concerning overhaul.
+
+**FAQ:** 
+* Torsten has added two questions and many minor improvements. A problem with unnumbered lists has been solved.
+* A link to esgf-user@lists.llnl.gov shall be added.
+* Matt writes a tutorial concerning topics change.
+* Torsten will get the right to merge.
+* Links to webpages outside ESGF are allowed.
+
+**Criteria for portal quality:** Torsten is of the opinion that it was sometimes appropriate to recommend one or more of our portals (index nodes) in an answer. The ESGF Datavisibility API is the only objective comparison of ESGF portals at the moment. Other possibilities were discussed.
+
+**ESGF admin list:** Matt will ask if a more more updated list of node admins exists.
 
 ###Notes:
 ---
