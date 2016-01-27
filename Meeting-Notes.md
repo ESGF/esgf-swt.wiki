@@ -11,15 +11,15 @@ Order descending by date (newest on top)
 ###Date: December 3, 2015 @9:00am PST
 
 ###Members in attendance: 
-Clair Trenham,
 Matthew Harris,
-Torsten Rathmann
+Torsten Rathmann,
+Clair Trenham
 
 ###Agenda:
 * ESGF F2F Conference: Support Working Team and "User Working Team" presentations by Matthew and Torsten
 
 ###Minutes:
-Matthew's and Torsten's slides can be presented unchanged.
+* Matthew's and Torsten's slides can be presented unchanged.
 ---
 
 ###Date: June 30, 2015 @7:00am PST
