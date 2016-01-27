@@ -19,8 +19,8 @@ Clair Trenham
 * ESGF F2F Conference: Support Working Team and "User Working Team" presentations by Matthew and Torsten
 
 ###Minutes:
-
 Matthew's and Torsten's slides can be presented unchanged.
+
 ---
 
 ###Date: June 30, 2015 @7:00am PST
