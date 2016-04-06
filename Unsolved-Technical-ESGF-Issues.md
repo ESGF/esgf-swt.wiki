@@ -10,7 +10,7 @@ OpenIDs issued by hydra.fsl.noaa.gov cannot be used with Wget scripts. Their use
     Certificate could not be retrieved
 
 Using the browser for download (HTTPServer link) is possible. If you are a user, create a new OpenID with another ESGF portal.
-* The HYDRA IdP is likely using a cert signed by the previous federation CA prior to the overhaul and upgrade to OpenSSL v1.01.  The solution would be an updated CSR and/or node upgrade.
+
 
 
 ## -H is often causing "party" error under Mac OS X
