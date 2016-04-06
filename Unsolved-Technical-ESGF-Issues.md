@@ -11,7 +11,7 @@ OpenIDs issued by hydra.fsl.noaa.gov cannot be used with Wget scripts. Their use
 
 Using the browser for download (HTTPServer link) is possible. If you are a user, create a new OpenID with another ESGF portal.
 
-
+* Is the HYDRA IdP running the old software stack (previous understanding)? If so, there might be an OpenSSL compatibility issue.
 
 ## -H is often causing "party" error under Mac OS X
 
@@ -32,5 +32,4 @@ If you are a user, utilize one of the special links for group registration on th
 ## Download from esgf-data1.ceda.ac.uk not possible
 
 Data node esgf-data1.ceda.ac.uk is not properly working at the moment. Download attempts via HTTPServer link or Wget script are ending with "Service Temporarily Unavailable".
-
 
