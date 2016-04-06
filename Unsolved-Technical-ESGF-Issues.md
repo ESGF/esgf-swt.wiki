@@ -28,7 +28,7 @@ Later registration to a data access group (user group, e.g. CMIP5 Research) incl
 If you are a user, utilize one of the special links for group registration on the portal's home. Most ESGF portals have them. Or wait or use another browser for registration.
 
 
-## Download from esgf-data1.ceda.ac.uk not possible recently
+## Download from esgf-data1.ceda.ac.uk not possible
 
 Data node esgf-data1.ceda.ac.uk is not properly working at the moment. Download attempts via HTTPServer link or Wget script are ending with "Service Temporarily Unavailable".
 
