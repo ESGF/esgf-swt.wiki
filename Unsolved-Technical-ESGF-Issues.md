@@ -18,12 +18,12 @@ The -H option usually enables users to run Wget scripts without user certificate
 
     ERROR : http request to OpenID Relying Party service failed
 
-The reason is unknown, especially we don't know why option -H is often winking and sometimes not.
+The reason is unknown, especially we don't know why option -H is sometimes working and sometimes not.
 
 
 ## Registration using Internet Explorer slowly
 
-Later registration to a data access group (user group, e.g. CMIP5 Research) included in a download via HTTPServer link is very slowly. I had to wait several minutes for the OpenID prompt under "Please type in your OpenID URL at the OpenID prompt below or select your home OpenID Provider from one of the options provided in the drop-down list" on esgf1.dkrz.de
+Later registration to a data access group (user group, e.g. CMIP5 Research) included in a download via HTTPServer link is very slowly with Internet Explorer 11. I had to wait several minutes for the OpenID prompt under "Please type in your OpenID URL at the OpenID prompt below or select your home OpenID Provider from one of the options provided in the drop-down list" on esgf1.dkrz.de
 
 If you are a user, utilize one of the special links for group registration on the portal's home. Most ESGF portals have them. Or wait or use another browser for registration.
 
