@@ -13,14 +13,12 @@ Using the browser for download (HTTPServer link) is possible. If you are a user,
 
 * Is the HYDRA IdP running the old software stack (previous understanding)? If so, there might be an OpenSSL compatibility issue.
 
-## -H is often causing "party" error under Mac OS X
+## Passwords containing ",/ or \ are not accepted with -H
 
-The -H option usually enables users to run Wget scripts without user certificates. Under Mac OS X this is not always a solution. Sometimes, script run is prematurely ending with the error message
+The -H option usually enables users to run Wget scripts without user certificates. Passwords containing """, "/" or "\" are not accepted and cause the error message 
+    HTTP request sent, awaiting response... 401 Unauthorized
 
-    ERROR : http request to OpenID Relying Party service failed
-
-The reason is unknown, especially we don't know why option -H is sometimes working and sometimes not.
-
+    Username/Password Authentication Failed.
 
 ## Registration using Internet Explorer slowly
 
