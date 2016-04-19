@@ -13,9 +13,10 @@ Using the browser for download (HTTPServer link) is possible. If you are a user,
 
 * Is the HYDRA IdP running the old software stack (previous understanding)? If so, there might be an OpenSSL compatibility issue.
 
-## Passwords containing ",/ or \ are not accepted with -H
+## Passwords containing ",/ or \ aren't accepted with -H
 
-The -H option usually enables users to run Wget scripts without user certificates. Passwords containing """, "/" or "\" are not accepted and cause the error message 
+The -H option usually enables users to run Wget scripts without user certificates. Nevertheless, passwords containing """, "/" or "\" are not accepted and cause unsuccessful retries. If the debug option -d is additionally used, the following error message is occurring:
+
     HTTP request sent, awaiting response... 401 Unauthorized
 
     Username/Password Authentication Failed.
