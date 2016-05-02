@@ -29,5 +29,6 @@ The ESGF Search RESTful API (move here from https://github.com/ESGF/esgf.github.
 ### After doing this, we need links to the new locations ###
 
 on page http://esgf.github.io/esgf-swt/ (recent ESGF Questions)
+
 on page https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_Guide (former ESGF User Guide)
 
