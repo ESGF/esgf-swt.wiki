@@ -14,7 +14,7 @@ download -> ESGF Download
 
 wget -> ESGF Wget (done)
 
-data -> ESGF Data (in progress)
+data -> ESGF Data (done)
 
 support (only one question) -> ESGF General
 
