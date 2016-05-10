@@ -10,7 +10,7 @@ login -> ESGF Login (done)
 
 search -> ESGF Search (done)
 
-download -> ESGF Download (in progress)
+download -> ESGF Download (done)
 
 wget -> ESGF Wget (done)
 
