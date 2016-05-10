@@ -4,7 +4,7 @@ Now, after ESGF overhaul, help information for users should be adapted and move 
 
 ###ESGF Questions (esgf.github.io) with its topics should move to CoG FAQs as follows:###
 
-general -> ESGF General (in progress)
+general -> ESGF General (done)
 
 login -> ESGF Login (done)
 
