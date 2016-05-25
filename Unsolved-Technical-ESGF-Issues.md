@@ -15,11 +15,13 @@ Using the browser for download (HTTPServer link) is possible. If you are a user,
 
 ## Passwords containing ",/ or \ aren't accepted with -H
 
-The -H option usually enables users to run Wget scripts without user certificates. Nevertheless, passwords containing """, "/" or "\" are not accepted and cause unsuccessful retries. If the debug option -d is additionally used, the following error message is occurring:
+The -H option usually enables users to run Wget scripts without user certificates. Nevertheless, a password containing a quotation mark """ is not accepted and causes unsuccessful retries. If the debug option -d is additionally used, the following error message is occurring:
 
     HTTP request sent, awaiting response... 401 Unauthorized
 
     Username/Password Authentication Failed.
+
+ESGF developers are working on this problem. In the meantime, users should simply change their password.
 
 ## Registration using Internet Explorer slowly
 
