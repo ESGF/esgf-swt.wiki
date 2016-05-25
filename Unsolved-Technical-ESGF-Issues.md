@@ -13,7 +13,7 @@ Using the browser for download (HTTPServer link) is possible. If you are a user,
 
 * Is the HYDRA IdP running the old software stack (previous understanding)? If so, there might be an OpenSSL compatibility issue.
 
-## Passwords containing quote are not accepted with -H
+## Passwords containing " are not accepted with -H
 
 The -H option usually enables users to run Wget scripts without user certificates. Nevertheless, a password containing a quotation mark """ is not accepted and causes unsuccessful retries. If the debug option -d is additionally used, the following error message is occurring:
 
