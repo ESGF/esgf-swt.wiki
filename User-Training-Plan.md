@@ -21,7 +21,7 @@ support -> ESGF General (done)
 
 ### CoG User Tutorials, section Data Search, should be completed by the following pages:
 
-Download data using Wget (in progress)
+Download data using Wget (done)
 
 Access data using OPeNDAP
 
