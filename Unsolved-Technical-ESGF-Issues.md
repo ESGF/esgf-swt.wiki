@@ -23,6 +23,10 @@ The -H option usually enables users to run Wget scripts without user certificate
 
 ESGF developers are working on this problem. In the meantime, users should simply change their password.
 
+## No return from OPeNDAP to search
+
+The OPeNDAP Dataset Access Form does not contain a button or link for return to last search or home.
+
 ## Registration using Internet Explorer slowly
 
 Later registration to a data access group (user group, e.g. CMIP5 Research) included in a download via HTTPServer link is very slowly with Internet Explorer 11. I had to wait several minutes for the OpenID prompt under "Please type in your OpenID URL at the OpenID prompt below or select your home OpenID Provider from one of the options provided in the drop-down list" on esgf1.dkrz.de
