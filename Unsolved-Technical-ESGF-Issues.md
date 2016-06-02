@@ -23,9 +23,9 @@ The -H option usually enables users to run Wget scripts without user certificate
 
 ESGF developers are working on this problem. In the meantime, users should simply change their password.
 
-## No return from OPeNDAP to search
+## No return from OPeNDAP to portal
 
-The OPeNDAP Dataset Access Form does not contain a button or link for return to last search or home.
+The OPeNDAP Dataset Access Form does not contain a button or link for return to last search or portal home.
 
 ## Registration using Internet Explorer slowly
 
