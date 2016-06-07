@@ -23,6 +23,10 @@ The -H option usually enables users to run Wget scripts without user certificate
 
 ESGF developers are working on this problem. In the meantime, users should simply change their password.
 
+## Broken link in the Help for the DODS Dataset Access Form
+
+The link to the DODS home page seems to be broken in the page Help for the DODS Dataset Access Form, for example at https://esgf.extra.cea.fr/thredds/dodsC/work_cmip5/output1/IPSL/IPSL-CM5A-LR/rcp45/6hr/atmos/6hrLev/r1i1p1/v20130506/ta/ta_6hrLev_IPSL-CM5A-LR_rcp45_r1i1p1_229601010300-230012312100.nc.html
+
 ## No return from OPeNDAP to portal
 
 The OPeNDAP Dataset Access Form does not contain a button or link for return to last search or portal home.
