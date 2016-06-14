@@ -19,18 +19,15 @@ data -> ESGF Data (done)
 support -> ESGF General (done)
 
 
-### CoG User Tutorials, section Data Search, should be completed by the following pages:
+### CoG User Tutorials should be completed by the following pages:
 
-Download data using Wget (done)
+Download data using Wget (new, done)
 
 Access data using OPeNDAP
 
-The ESGF Search RESTful API (move here from https://github.com/ESGF/esgf.github.io/wiki/ESGF_Search_REST_API)
+The ESGF Search RESTful API (done)
 
-
-### CoG User Tutorials, section Login/OpenID, should be completed by the following page:
-
-ESGF data access groups (done)
+ESGF data access groups (new, done)
 
 
 ### After doing this, we need links to the new locations ###
