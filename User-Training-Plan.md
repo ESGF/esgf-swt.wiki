@@ -32,7 +32,7 @@ ESGF data access groups (new, done)
 
 ### After doing this, we need links to the new locations ###
 
-on page http://esgf.github.io/esgf-swt/ (recent ESGF Questions)
+on page http://esgf.github.io/esgf-swt/ (done)
 
-on page https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_Guide (former ESGF User Guide)
+on page https://github.com/ESGF/esgf.github.io/wiki/ESGF_User_Guide (former ESGF User Guide) (done)
 
