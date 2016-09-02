@@ -31,6 +31,10 @@ The link to the DODS home page seems to be broken in the page Help for the DODS 
 
 The OPeNDAP Dataset Access Form does not contain a button or link for return to last search or portal home.
 
+## No return from group registration to portal
+
+Registration to a data access control group following a link on Home leads to a page with the message "Your request has been approved automatically​". This page does not contain a button or link for return to portal home. Example: https://pcmdi.llnl.gov/ac/subscribe/CMIP5%20Research/?approved=True
+
 ## Registration using Internet Explorer slowly
 
 Later registration to a data access group (user group, e.g. CMIP5 Research) included in a download via HTTPServer link is very slowly with Internet Explorer 11. I had to wait several minutes for the OpenID prompt under "Please type in your OpenID URL at the OpenID prompt below or select your home OpenID Provider from one of the options provided in the drop-down list" on esgf1.dkrz.de
