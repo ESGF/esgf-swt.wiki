@@ -1,18 +1,6 @@
 This page offers information about unsolved technical ESGF issues found by users and support staff. It is mainly addressed to ESGF developers but end users may also benefit and avoid useless tries.
 
 
-## Issues with hydra OpenIDs
-
-OpenIDs issued by hydra.fsl.noaa.gov cannot be used with Wget scripts. Their use causes premature end of script run and the following error message:
-
-    Retrieving Credentials...Unrecognized SSL message, plaintext connection?
-    Use --help to display help.
-    Certificate could not be retrieved
-
-Using the browser for download (HTTPServer link) is possible. If you are a user, create a new OpenID with another ESGF portal.
-
-* Is the HYDRA IdP running the old software stack (previous understanding)? If so, there might be an OpenSSL compatibility issue.
-
 ## Passwords containing " are not accepted with -H
 
 The -H option usually enables users to run Wget scripts without user certificates. Nevertheless, a password containing a quotation mark """ is not accepted and causes unsuccessful retries. If the debug option -d is additionally used, the following error message is occurring:
