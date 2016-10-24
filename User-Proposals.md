@@ -1,7 +1,7 @@
 This page contains proposals from users how ESGF could be improved. These wishes were usually expressed in connection with a question.
 
 ### Link to FAQ in case the browser is unsupported
-Visitors using unsupported browsers should be directed to a FAQ page, ideally with a note that says the present browse is unsupported
+Visitors using unsupported browsers should be directed to a FAQ question, ideally with a note that says the present browse is unsupported
 
 ### Group requirements should be fulfilled with account creation or at least clearer
 "One would think if they granted you access with a login for an account, that you should also be granted access to data. Weird that it is an entire separate  process that was not an option (or not clearly noted that it would be needed) when I logged in initially."
