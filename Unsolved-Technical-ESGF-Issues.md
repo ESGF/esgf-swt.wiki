@@ -1,5 +1,8 @@
 This page offers information about unsolved technical ESGF issues found by users and support staff. It is mainly addressed to ESGF developers but end users may also benefit and avoid useless tries.
 
+## Personal certificate wrongly inquired and assigned to old OpenID under Firefox
+
+From a user: "I went through the description of the data browsing process step-by-step. All this was nicely explained on the webpage and worked as expected except for the final download. As I selected Cordex data for EUR44 with REMO for RCP8.5, I was asked to register for a group membership.  I selected “CORDEX_research” and pressed “Register”. Then I acknowledged the “Terms of use” for the data. Unfortunately, I received a lengthy Java error message entitled “HTTP Status 500 - java.lang.Exception: HTTP POST request failed: url=https://esg-dn1.nsc.liu.se/esgf-idp/secure/registrationService.htm error=HTTP/1.1 500 500”. This problem occurred with Mozilla Firefox, while Microsoft Edge worked as expected and the data download succeeded. This issue seems to be related to having had an old OpenID (2013) and a personal certificate. When I created a new OpenID and tried to download data, I was asked to show my certificate. When I clicked “no”, I was able to download data. When, in a new private session, I clicked “yes”, I again ran into the bug described above – I was asked to join the group followed by a java traceback."
 
 ## Passwords containing " are not accepted with -H
 
