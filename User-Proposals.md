@@ -1,5 +1,8 @@
 This page contains proposals from users how ESGF could be improved. These wishes were usually expressed in connection with a question.
 
+### Only one login
+Only one login per session should be sufficient for account page, download from data nodes and utilisation of Climate4impact portal.
+
 ### Link to FAQ in case the browser is unsupported
 Visitors using unsupported browsers should be directed to a FAQ question, ideally with a note that says the present browse is unsupported
 
